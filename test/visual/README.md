@@ -1,6 +1,6 @@
 # Personal-site visual and interaction checks
 
-The approved source baseline is `4100487efa8db64510ee17c9052788c8157f813e`. Build it independently, then purge its CSS with the same locked PurgeCSS executable as the candidate. Keep its generated output outside the site source. The deployment workflow provides an executable example.
+The approved source baseline is `74e1739bf0a5b0cc1d4d38373866803e2bb2872f`. Build it independently, then purge its CSS with the same locked PurgeCSS executable as the candidate. Keep its generated output outside the site source. The deployment workflow provides an executable example.
 
 Locally, put that output at `../baseline-site`, or set `BASELINE_DIR` to its absolute path. Build and purge the candidate in `_site`, then run:
 
